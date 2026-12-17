@@ -107,3 +107,7 @@ Script for Axis devices and Rasberry Pi that allows to display of weighing resul
 
 Script for Axis devices and Raspberry Pi that reads RSS/Atom feeds and pushes article titles or descriptions to the CamOverlay App Infoticker or Custom Graphics widget. The script supports RSS 2.0, Atom, and RSS 1.0 (RDF) feed formats with automatic redirect handling.
 
+
+## streamFailover
+
+Script for Axis devices that keeps a live stream (e.g. YouTube) running when the primary camera goes offline. The package runs on a backup camera and checks the primary camera through the CamStreamer cloud. When the primary camera is unavailable, it starts a prepared backup stream in the CamStreamer App (with the same stream key, e.g. with "Camera is offline" graphics), and stops it again once the primary camera is back. Optionally, a specific stream on the primary camera can be required to be running. Source code [here](https://github.com/CamStreamer/CamScripterApp_examples/tree/master/streamFailover).
